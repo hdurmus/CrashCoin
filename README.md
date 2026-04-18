@@ -1,0 +1,2 @@
+# CrashCoin
+CrashCoin
